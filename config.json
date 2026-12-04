@@ -1,0 +1,9 @@
+{
+  "_comment": "App 1 (MyNISSAN SPA) settings. Public values only - a SPA has no client secret. Local override: config.local.json (not committed).",
+  "baseUrl": "https://api.nissan-pic-dev.click/t/mynissanpoc",
+  "accountsUrl": "https://accounts.nissan-pic-dev.click/t/mynissanpoc",
+  "clientId": "UkehSdThldh1CFPpxbJ_NssfWYwa",
+  "appId": "d9334293-f982-4839-a65c-c8c7cb029af5",
+  "accountAppUrl": "https://CHANGE-ME/nop-account",
+  "scopes": "openid profile email phone address internal_login"
+}
