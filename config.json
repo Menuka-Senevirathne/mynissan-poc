@@ -4,7 +4,7 @@
   "accountsUrl": "https://accounts.nissan-pic-dev.click/t/mynissanpoc",
   "clientId": "UkehSdThldh1CFPpxbJ_NssfWYwa",
   "appId": "d9334293-f982-4839-a65c-c8c7cb029af5",
-  "accountAppUrl": "https://CHANGE-ME/nop-account",
+  "accountAppUrl": "https://accounts.nissan-pic-dev.click/nop-account",
   "scopes": "openid profile email phone address internal_login",
   "registerDirect": true
 }
